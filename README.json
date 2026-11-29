@@ -47,7 +47,7 @@
             "open_issues": 1,
             "owner": "Hvass-Labs",
             "repo": "TensorFlow-Tutorials",
-            "stars": 9269,
+            "stars": 9268,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -146,7 +146,7 @@
             "open_issues": 3,
             "owner": "astorfi",
             "repo": "TensorFlow-World",
-            "stars": 4485,
+            "stars": 4484,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -174,7 +174,7 @@
             "open_issues": 22,
             "owner": "guillaume-chevalier",
             "repo": "LSTM-Human-Activity-Recognition",
-            "stars": 3491,
+            "stars": 3490,
             "topics": [
               "activity-recognition",
               "deep-learning",
@@ -601,7 +601,7 @@
             "open_issues": 176,
             "owner": "ibab",
             "repo": "tensorflow-wavenet",
-            "stars": 5422,
+            "stars": 5421,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -780,7 +780,7 @@
             "open_issues": 7,
             "owner": "astorfi",
             "repo": "lip-reading-deeplearning",
-            "stars": 1906,
+            "stars": 1907,
             "topics": [
               "3d-convolutional-network",
               "computer-vision",
@@ -1155,7 +1155,7 @@
             "open_issues": 42,
             "owner": "zsdonghao",
             "repo": "u-net-brain-tumor",
-            "stars": 536,
+            "stars": 535,
             "topics": [
               "medical-imaging",
               "tensorflow",
@@ -1900,7 +1900,7 @@
             "open_issues": 428,
             "owner": "magenta",
             "repo": "magenta",
-            "stars": 19779,
+            "stars": 19778,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -1982,7 +1982,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77636,
+            "stars": 77635,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2003,7 +2003,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77636,
+            "stars": 77635,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2024,7 +2024,7 @@
             "open_issues": 45,
             "owner": "google-deepmind",
             "repo": "sonnet",
-            "stars": 9978,
+            "stars": 9979,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -2144,7 +2144,7 @@
             "open_issues": 81,
             "owner": "transcranial",
             "repo": "keras-js",
-            "stars": 4961,
+            "stars": 4962,
             "topics": [
               "deep-learning",
               "javascript",
@@ -2203,7 +2203,7 @@
             "open_issues": 45,
             "owner": "tensorforce",
             "repo": "tensorforce",
-            "stars": 3302,
+            "stars": 3301,
             "topics": [
               "control",
               "deep-reinforcement-learning",
@@ -2593,7 +2593,7 @@
             "open_issues": 1,
             "owner": "ml-tooling",
             "repo": "ml-workspace",
-            "stars": 3553,
+            "stars": 3552,
             "topics": [
               "anaconda",
               "data-analysis",
@@ -2694,7 +2694,7 @@
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77636,
+            "stars": 77635,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2751,11 +2751,11 @@
             "id": 21289110,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T02:09:07Z",
-            "open_issues": 19,
+            "last_commit": "2026-11-28T23:04:26Z",
+            "open_issues": 18,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 337596,
+            "stars": 337783,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2772,7 +2772,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:15:06.842Z",
+    "last_updated": "2026-11-29T03:17:04.108Z",
     "original_repository_info": {
       "archived": false,
       "description": "TensorFlow - A curated list of dedicated resources http://tensorflow.org",
@@ -2784,7 +2784,7 @@
       "open_issues": 34,
       "owner": "jtoy",
       "repo": "awesome-tensorflow",
-      "stars": 17534,
+      "stars": 17533,
       "topics": []
     },
     "original_repository_sha": "2c1780ae4ce541d5abb9b8a3bd5976a9ab3bfb29",
