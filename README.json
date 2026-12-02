@@ -19,7 +19,7 @@
             "open_issues": 229,
             "owner": "aymericdamien",
             "repo": "TensorFlow-Examples",
-            "stars": 43729,
+            "stars": 43730,
             "topics": [
               "deep-learning",
               "examples",
@@ -47,7 +47,7 @@
             "open_issues": 1,
             "owner": "Hvass-Labs",
             "repo": "TensorFlow-Tutorials",
-            "stars": 9270,
+            "stars": 9271,
             "topics": [
               "deep-learning",
               "machine-learning",
@@ -336,7 +336,7 @@
             "open_issues": 1,
             "owner": "kubeflow",
             "repo": "kubeflow",
-            "stars": 15986,
+            "stars": 15985,
             "topics": [
               "agentic-ai",
               "ai",
@@ -580,7 +580,7 @@
             "open_issues": 6,
             "owner": "anishathalye",
             "repo": "neural-style",
-            "stars": 5545,
+            "stars": 5546,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -873,7 +873,7 @@
             "open_issues": 17,
             "owner": "taehoonlee",
             "repo": "tensornets",
-            "stars": 995,
+            "stars": 994,
             "topics": [
               "deep-learning",
               "densenet",
@@ -1739,7 +1739,7 @@
           "description": "A long list of recent generative models implemented in clean, easy to reuse, Tensorflow 2 code (Plain Autoencoder, VAE, VQ-VAE, PixelCNN, Gated PixelCNN, PixelCNN++, PixelSNAIL, Conditional Neural Processes).",
           "children": [],
           "repo_info": {
-            "archived": false,
+            "archived": true,
             "description": "Sarus implementation of classical ML models. The models are implemented using the Keras API of tensorflow 2. Vizualization are implemented and can be seen in tensorboard.",
             "homepage": "https://sarus.tech/",
             "id": 277562433,
@@ -1978,11 +1978,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -1999,11 +1999,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2144,7 +2144,7 @@
             "open_issues": 81,
             "owner": "transcranial",
             "repo": "keras-js",
-            "stars": 4962,
+            "stars": 4961,
             "topics": [
               "deep-learning",
               "javascript",
@@ -2173,7 +2173,7 @@
             "open_issues": 16,
             "owner": "yahoo",
             "repo": "TensorFlowOnSpark",
-            "stars": 3847,
+            "stars": 3848,
             "topics": [
               "cluster",
               "featured",
@@ -2203,7 +2203,7 @@
             "open_issues": 45,
             "owner": "tensorforce",
             "repo": "tensorforce",
-            "stars": 3301,
+            "stars": 3302,
             "topics": [
               "control",
               "deep-reinforcement-learning",
@@ -2357,7 +2357,7 @@
             "open_issues": 15,
             "owner": "somaticio",
             "repo": "tensorflow.rb",
-            "stars": 827,
+            "stars": 826,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2690,11 +2690,11 @@
             "id": 51117837,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-16T22:46:00Z",
+            "last_commit": "2026-12-01T17:50:15Z",
             "open_issues": 1271,
             "owner": "tensorflow",
             "repo": "models",
-            "stars": 77633,
+            "stars": 77632,
             "topics": []
           },
           "first_seen": "2026-08-28T06:21:33.258Z"
@@ -2752,10 +2752,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-11-28T23:04:26Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "vinta",
             "repo": "awesome-python",
-            "stars": 338294,
+            "stars": 338564,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2772,7 +2772,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:12:42.937Z",
+    "last_updated": "2026-12-02T17:51:26.646Z",
     "original_repository_info": {
       "archived": false,
       "description": "TensorFlow - A curated list of dedicated resources http://tensorflow.org",
